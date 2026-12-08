@@ -26,6 +26,21 @@ The objective is to analyze sales performance, profitability, regional performan
 - Furniture transactions with discounts of 30% or higher showed negative total profit in the analyzed discount groups.
 - November 2017 recorded the highest monthly sales.
 
+## Project Visualizations
+
+### 1. Monthly Sales Trend
+![Monthly Sales Trend](visualizations/charts/monthly_sales_trend.png)
+
+### 2. Sales by Region
+![Regional Sales](visualizations/charts/regional_sales.png)
+
+### 3. Sales by Category
+![Category Sales](visualizations/charts/category_sales.png)
+
+### 4. Profit by Category
+![Profit by Category](visualizations/charts/profit_by_category.png)
+
+
 ## Tools & Technologies
 - Python
 - Pandas
